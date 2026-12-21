@@ -3,7 +3,9 @@ pluginManagement {
         google()
         mavenCentral()
         gradlePluginPortal()
-        maven("https://maven.myket.ir")
+    }
+    plugins {
+        id("com.android.application") version "8.13.0"
     }
 }
 dependencyResolutionManagement {
